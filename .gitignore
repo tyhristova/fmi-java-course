@@ -1,0 +1,20 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java compilation
+*.class
+out/
+out.production.*/
+target/
+build/
+
+# Temporary test entry points
+Main.java
+
+# macOS
+.DS_Store
+
+# Local files
+.env
+*.log
